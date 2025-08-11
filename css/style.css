@@ -1,0 +1,367 @@
+.highlight-your {
+    color: #0263f4;
+    font-weight: 1000;
+    font-size: 4rem; /* Adjust this value as needed */
+}
+#process {
+    position: relative;
+    padding: 75px 0 45px 0;
+    background: #f7f7f7;
+}
+
+#process .process-col {
+    width: 100%;
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+#process .process-col::after {
+    position: absolute;
+    top: 12px;
+    right: -12px;
+    content: "\f105";
+    font-family: "Font Awesome 5 Free";
+    font-weight: 900;
+    font-size: 45px;
+    color: #dddddd;
+}
+
+#process .col-md-4:last-child .process-col::after {
+    display: none;
+}
+
+#process .process-col i {
+        color: #007bff;
+    font-size: 90px;
+    margin-bottom: 15px;
+}
+
+#process .process-col h2 {
+        color: #007bff;
+    font-size: 30px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+#process .process-col p {
+    font-size: 16px;
+    margin: 0;
+}
+
+ body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+
+    .section-header h2 {
+      font-weight: 700;
+      margin-bottom: 0.5rem;
+    }
+
+    .section-header p {
+      color: #666;
+      max-width: 600px;
+      margin: auto;
+    }
+
+    .product-feature,
+    .process-col,
+    .product-single,
+    .testimonial-item,
+    .contact-info {
+      background: #fff;
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+      padding: 20px;
+      margin-bottom: 20px;
+    }
+
+    .product-icon i {
+      font-size: 2rem;
+      color: #007bff;
+    }
+
+    .testimonial-img img {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+    }
+
+    .btn-primary {
+      background-color: #007bff;
+      border-color: #007bff;
+    }
+
+    .btn-primary:hover {
+      background-color: #0056b3;
+      border-color: #004085;
+    }
+
+    #testimonials {
+    background: #f8f9fa;
+    padding: 60px 0;
+}
+
+.testimonials-carousel {
+    display: flex;
+    flex-wrap: nowrap;
+    overflow: hidden;
+}
+
+.testimonial-item {
+    background: #fff;
+    border-radius: 12px;
+    padding: 30px 20px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+    text-align: center;
+    transition: transform 0.3s ease;
+    margin: 15px;
+}
+
+.testimonial-item:hover {
+    transform: translateY(-10px);
+}
+
+.testimonial-img {
+    width: 100px;
+    height: 100px;
+    margin: 0 auto 20px;
+    overflow: hidden;
+    border-radius: 50%;
+    border: 4px solid #0d6efd;
+}
+
+.testimonial-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.testimonial-content h3 {
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin: 10px 0 5px;
+}
+
+.testimonial-content h4 {
+    font-size: 1rem;
+    color: #6c757d;
+    margin-bottom: 15px;
+}
+
+.testimonial-content p {
+    font-size: 0.95rem;
+    color: #333;
+    line-height: 1.6;
+    padding: 0 10px;
+}
+  #get-reviews h2 {
+    color: #2c3e50;
+  }
+
+  #get-reviews textarea:focus,
+  #get-reviews input:focus,
+  #get-reviews select:focus {
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+  }
+#feature .section-header h2 {
+    font-family: 'Baloo 2', 'Poppins', sans-serif;
+    font-size: 48px;
+    font-weight: 700;
+    color: #007bff; /* Primary blue tone */
+    letter-spacing: 1px;
+    margin-bottom: 20px;  /* Better spacing below heading */
+    text-align: center;
+    /* padding: 10px 0;       Vertical padding only */
+}
+
+
+#process .section-header h2 {
+    font-family: 'Baloo 2', 'Poppins', sans-serif;
+    font-size: 48px;
+    font-weight: 700;
+    color: #007bff;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+    text-align: center; /* This centers the heading text */
+    /* padding: 10px; */
+}
+#products .section-header h2 {
+    font-family: 'Baloo 2', 'Poppins', sans-serif;
+    font-size: 48px;
+    font-weight: 700;
+    color: #007bff;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+    text-align: center; /* This centers the heading text */
+    /* padding: 10px; */
+}
+#testimonials .section-header h2 {
+    font-family: 'Baloo 2', 'Poppins', sans-serif;
+    font-size: 48px;
+    font-weight: 700;
+    color: #007bff;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+    text-align: center; /* This centers the heading text */
+    /* padding: 10px; */
+}
+/* Full-screen section style */
+.fullscreen-section {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  /* padding: 100px 20px; Adjust padding as needed */
+  scroll-margin-top: 80px; /* Prevent navbar from hiding the top part */
+  box-sizing: border-box;
+}
+
+/* Ensure consistent spacing inside the section */
+.fullscreen-section .container {
+  text-align: center;
+}
+#footer a:hover {
+  color: #00f0ff;
+}
+
+#footer i {
+  font-size: 1.2rem;
+  transition: color 0.3s;
+}
+
+#products {
+    position: relative;
+    padding: 90px 0;
+}
+
+#products .product-single {
+    position: relative;
+    width: 100%;
+    padding: 30px;
+    text-align: center;
+    background: #e7e7e7;
+    border-radius: 5px;
+}
+
+#products .product-single .product-img {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    margin-bottom: 30px;
+}
+
+#products .product-img img {
+    max-width: 100%;
+}
+
+#products .product-content {
+    position: relative;
+    width: 100%;
+}
+
+#products .product-content h2 {
+    color: #007bff;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+#products .product-content h3 {
+    color: #007bff;
+    font-size: 25px;
+    font-weight: 700;
+}
+
+#products .product-content .btn {
+    color: #007bff;
+    font-size: 18px;
+    border: 2px solid #4F84C4;
+}
+
+#products .product-content .btn:hover {
+    color: #ffffff;
+    background:#007bff;
+}
+
+
+.product-single {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    z-index: 1;
+    position: relative;
+}
+
+.product-single:hover {
+    transform: scale(1.05);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+    z-index: 2;
+}
+/* Mobile devices (max-width: 767px) */
+@media (max-width: 767px) {
+  .product-single {
+    margin-bottom: 20px;
+  }
+
+  .section-header h2 {
+    font-size: 1.5rem;
+  }
+
+  .section-header p {
+    font-size: 0.95rem;
+  }
+
+  header h1 {
+    font-size: 2rem;
+  }
+
+  header p.lead {
+    font-size: 1rem;
+  }
+
+  .btn {
+    font-size: 0.9rem;
+    padding: 10px 20px;
+  }
+
+  .navbar-brand {
+    font-size: 1.2rem;
+  }
+
+  .product-single h5 {
+    font-size: 1rem;
+  }
+
+  .product-single p {
+    font-size: 0.9rem;
+  }
+}
+
+/* Tablets and small laptops (768px to 991px) */
+@media (min-width: 768px) and (max-width: 991px) {
+  .section-header h2 {
+    font-size: 2rem;
+  }
+
+  .section-header p {
+    font-size: 1rem;
+  }
+
+  header h1 {
+    font-size: 2.5rem;
+  }
+
+  header p.lead {
+    font-size: 1.2rem;
+  }
+
+  .product-single h5 {
+    font-size: 1.1rem;
+  }
+
+  .product-single p {
+    font-size: 1rem;
+  }
+}
+
+.nav-link:hover {
+    color: #007bff;
+}
